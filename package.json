@@ -1,0 +1,23 @@
+{
+  "name": "payment-gateway-module",
+  "version": "1.0.0",
+  "description": "A lightweight, reusable Payment Gateway Module using Node.js and Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "payment",
+    "gateway",
+    "express",
+    "node",
+    "api",
+    "mock"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
